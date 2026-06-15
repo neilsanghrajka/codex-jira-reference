@@ -6,6 +6,8 @@ It uses the same repo-marketplace layout that `$plugin-creator` scaffolds for sh
 
 It is designed for teams that want the same Jira connection, but team-specific behavior: default project keys, common JQL, issue creation rules, and workflow guardrails.
 
+Public gist snapshot: https://gist.github.com/neilsanghrajka/cf864d1b743bee4606525dfa363fbef6
+
 ![Architecture](docs/architecture.svg)
 
 ## What This Reference Shows
