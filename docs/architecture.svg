@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="420" viewBox="0 0 980 420" role="img" aria-labelledby="title desc">
+  <title id="title">Codex Jira Rovo Plugin Architecture</title>
+  <desc id="desc">Diagram showing Codex app, a team plugin, the official Atlassian Rovo MCP server, Jira Cloud, and optional hooks.</desc>
+  <rect width="980" height="420" fill="#f7f8fa"/>
+  <rect x="40" y="70" width="190" height="110" rx="12" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+  <text x="135" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827">Codex App</text>
+  <text x="135" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#374151">User prompts</text>
+  <text x="135" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#374151">Approvals</text>
+
+  <rect x="300" y="35" width="260" height="180" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="430" y="72" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827">Team Codex Plugin</text>
+  <text x="430" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#374151">.mcp.json</text>
+  <text x="430" y="127" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#374151">Jira skills</text>
+  <text x="430" y="149" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#374151">Project defaults</text>
+  <text x="430" y="171" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#374151">Optional hooks</text>
+
+  <rect x="650" y="70" width="250" height="110" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+  <text x="775" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827">Atlassian Rovo MCP</text>
+  <text x="775" y="136" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#374151">Official Atlassian endpoint</text>
+  <text x="775" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#374151">OAuth + org permissions</text>
+
+  <rect x="650" y="270" width="250" height="90" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="775" y="308" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827">Jira Cloud</text>
+  <text x="775" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#374151">Projects, issues, workflows</text>
+
+  <rect x="300" y="270" width="260" height="90" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+  <text x="430" y="306" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#111827">Team Policy Hook</text>
+  <text x="430" y="334" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#374151">Example: block Done until PR is merged</text>
+
+  <path d="M230 125 H300" stroke="#4b5563" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M560 125 H650" stroke="#4b5563" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M775 180 V270" stroke="#4b5563" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M430 215 V270" stroke="#4b5563" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M560 315 H650" stroke="#4b5563" stroke-width="3" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4b5563"/>
+    </marker>
+  </defs>
+</svg>
+

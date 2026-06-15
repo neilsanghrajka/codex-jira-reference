@@ -1,0 +1,24 @@
+{
+  "name": "codex-jira-rovo",
+  "version": "1.0.0",
+  "description": "Team Jira workflows for Codex using the official Atlassian Rovo MCP Server.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Codex Jira Rovo",
+    "shortDescription": "Team Jira defaults, workflows, and guardrails for Codex.",
+    "developerName": "Example Team",
+    "category": "Productivity",
+    "capabilities": [
+      "Jira issue search",
+      "Jira issue triage",
+      "Jira workflow guardrails"
+    ],
+    "defaultPrompt": [
+      "Use Jira to review open bugs in our default project.",
+      "Use Jira to turn this spec into backlog-ready tickets."
+    ]
+  }
+}
+

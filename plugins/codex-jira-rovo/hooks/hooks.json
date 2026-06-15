@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__(atlassian|atlassian_rovo_remote)\\.transitionJiraIssue$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ${PLUGIN_ROOT}/hooks/check_jira_done_pr_merged.py",
+            "timeout": 30,
+            "statusMessage": "Checking Jira Done transition policy"
+          }
+        ]
+      }
+    ]
+  }
+}
