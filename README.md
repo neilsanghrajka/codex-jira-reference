@@ -150,6 +150,15 @@ You can add more skills, for example:
 - `summarize-blocked-work`
 - `create-release-notes-from-done-issues`
 
+## Customizing
+
+You do not have to hand-write any of this. To change behavior, just tell Codex what you want in plain language and let it do the work:
+
+- `$skill-creator` to add or edit a skill, for example: "Use $skill-creator to add a skill that turns a spec into backlog-ready Jira stories in project KAN."
+- `$plugin-creator` to change the plugin itself, for example: "Use $plugin-creator to add the spec-to-backlog skill to my codex-jira-rovo plugin."
+
+Codex scaffolds the files, wires them into the plugin, and you can refine from there.
+
 ## Optional Hook Example
 
 The hook example guards Jira status transitions:
@@ -200,7 +209,7 @@ Then open Codex, install **Codex Jira Rovo** from the **Codex Jira Reference** m
 For a public GitHub repo, use the repo shorthand:
 
 ```bash
-codex plugin marketplace add YOUR_GITHUB_OWNER/codex-jira-reference
+codex plugin marketplace add neilsanghrajka/codex-jira-reference
 ```
 
 You can also use `$plugin-creator` to wire the plugin into a local or repo marketplace from inside Codex.
