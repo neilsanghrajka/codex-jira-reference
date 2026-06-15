@@ -107,6 +107,8 @@ The plugin manifest points Codex to the skill folder, the MCP config, and the op
   "name": "codex-jira-rovo",
   "version": "1.0.0",
   "description": "Team Jira workflows for Codex using the official Atlassian Rovo MCP Server.",
+  "homepage": "https://github.com/neilsanghrajka/codex-jira-reference",
+  "repository": "https://github.com/neilsanghrajka/codex-jira-reference",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "hooks": "./hooks/hooks.json"
